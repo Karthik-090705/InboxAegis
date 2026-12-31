@@ -4,7 +4,7 @@ import {
   Routes,
   Route,
 } from "react-router-dom";
-
+import DemoNotice from "./components/DemoNotice";
 import History from "./pages/History";
 import MainLayout from "./layouts/MainLayout";
 import GmailIntegration from "./pages/GmailIntegration";
@@ -37,6 +37,8 @@ function ComingSoon({ title, description }) {
   );
 }
 
+const isDemoMode = import.meta.env.VITE_DEMO_MODE === "true";
+
 export default function App() {
   return (
     <BrowserRouter>
@@ -65,12 +67,20 @@ export default function App() {
 
           <Route
             path="history"
-            element={<History />}
+            element={
+              isDemoMode
+                ? <DemoNotice />
+                : <History />
+            }
           />
 
           <Route
             path="gmail"
-            element={<GmailIntegration />}
+            element={
+              isDemoMode
+                ? <DemoNotice />
+                : <GmailIntegration />
+            }
           />
 
           <Route
