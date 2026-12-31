@@ -2,6 +2,16 @@
 
 ### AI-Powered Email Spam Detection and Security System
 
+## 🚀 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-InboxAegis-10B981?style=for-the-badge&logo=render&logoColor=white)](https://inboxaegis-web.onrender.com)
+
+- **Frontend:** https://inboxaegis-web.onrender.com
+- **Backend API:** https://inboxaegis.onrender.com
+- **API Documentation:** https://inboxaegis.onrender.com/docs
+
+> Gmail integration and private detection history are available in the local version only.
+
 **Smart Detection. Stronger Protection.**
 
 InboxAegis is an intelligent email security platform that uses Machine Learning and Natural Language Processing (NLP) to classify emails as spam or legitimate, identify suspicious content, and provide email security analytics.

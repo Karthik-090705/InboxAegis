@@ -6,6 +6,7 @@ from backend.database import Base, engine, get_db
 from backend.models import DetectionHistory
 from backend.routes.history import router as history_router
 from backend.routes.gmail import router as gmail_router
+from backend.config import IS_PRODUCTION, ALLOWED_ORIGINS
 import pandas as pd
 
 from fastapi import (
@@ -40,22 +41,20 @@ app = FastAPI(
 
 Base.metadata.create_all(bind=engine)
 
-app.include_router(history_router)
-app.include_router(gmail_router)
+if not IS_PRODUCTION:
+    app.include_router(history_router)
+
+if not IS_PRODUCTION:
+    app.include_router(gmail_router)
 
 # Allow local React frontend
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-        "http://localhost:3000"
-    ],
-    allow_credentials=True,
+    allow_origins=ALLOWED_ORIGINS,
+    allow_credentials=not IS_PRODUCTION,
     allow_methods=["*"],
-    allow_headers=["*"]
+    allow_headers=["*"],
 )
-
 
 # Home endpoint
 @app.get("/")
