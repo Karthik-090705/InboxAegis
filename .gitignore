@@ -1,0 +1,54 @@
+# Python & Virtual Environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite Databases & Backups
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.db.bak
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Google OAuth / Gmail Credentials & Tokens
+credentials.json
+client_secret*.json
+token.json
+token.pickle
+oauth*.json
+
+# Private Email Data & Temporary Uploads
+*.eml
+*.mbox
+private_emails/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
+# Google OAuth credentials
+credentials.json
+token.json
+client_secret*.json
+
+# Environment variables
+.env
+.env.*
+!.env.example

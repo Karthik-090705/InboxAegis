@@ -1,0 +1,39 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Frontend
+node_modules/
+dist/
+
+# Google OAuth credentials
+credentials.json
+token.json
+client_secret*.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Private database
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Datasets
+dataset/raw/
+dataset/processed/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
